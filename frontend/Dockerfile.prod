@@ -19,7 +19,7 @@ ENV VITE_API_URL=$VITE_API_URL \
 RUN npm run build
 
 # Rama estable de nginx (las pares: 1.30), no la mainline que trae "nginx:alpine"
-FROM nginx:1.30.6-alpine3.24
+FROM nginx:1.30.8-alpine3.24
 
 # Parches de seguridad de Alpine publicados después de la imagen de nginx (p. ej.
 # brotli, curl, expat): la etiqueta fija la versión de nginx y de Alpine, no la de
